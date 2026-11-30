@@ -63,6 +63,7 @@ Currently seeking roles in detection engineering, SOC analysis, and MDR operatio
 
 | Project | Description |
 |---|---|
+| [🤖 Enterprise AI Security Investigation Assistant](https://github.com/philipzangara/Enterprise-AI-Security-Investigation-Assistant) | A read-only Python CLI that normalizes Microsoft Sentinel alerts, enriches findings with MITRE ATT&CK intelligence, and generates bounded, prompt-injection-hardened triage reports across local and cloud LLMs. |
 | [🚩 Vulnerability Management Program Implementation](https://github.com/philipzangara/vulnerability-management-program) | Implementing a mock vulnerability management program |
 | [💻 Programmatic Vulnerability Remediations](https://github.com/philipzangara/cyber-range) | Powershell, BASH, & Shell Commands to remediate vulnerabilities |
 | [🎯 Threat Hunt Reports](https://github.com/philipzangara/threathunt) | From Cyber Range |
