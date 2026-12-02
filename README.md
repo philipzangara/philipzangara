@@ -78,4 +78,4 @@ Currently seeking roles in detection engineering, SOC analysis, and MDR operatio
 | [🔊 Suricata ET Noise Analysis](https://philipzangara.com/?p=103) | Analyzed Emerging Threats ruleset noise on a live home network |
 ---
 
-Building security tools that answer real questions. Open to roles in threat detection, MDR, and SOC operations.
+Building security tools that answer real questions. Open to SOC Analyst, Threat Detection, MDR, and Security Operations opportunities.
