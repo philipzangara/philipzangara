@@ -14,11 +14,7 @@
 
 ### About Me
 
-Cybersecurity professional specializing in threat detection, SIEM engineering, and security workflow automation. My work spans blue-team operations, detection rule development, and threat intelligence with hands-on experience across Splunk, Sigma, Suricata, and MITRE ATT&CK.
-
-I build detections, not just monitor for them. Projects include Sigma rules converted to Splunk SPL, a CTI dashboard correlating AlienVault OTX against live Sysmon telemetry, and Python tools for phishing triage and IOC enrichment.
-
-Currently seeking roles in detection engineering, SOC analysis, and MDR operations.
+Cybersecurity analyst focused on security operations, threat hunting, security automation, and AI-assisted security workflows. Building security tools, Microsoft Sentinel investigations, and threat intelligence projects with Python, Splunk, and MITRE ATT&CK.
 
 ---
 
