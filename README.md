@@ -22,7 +22,7 @@ Cybersecurity analyst focused on security operations, threat hunting, security a
 
 | Certification | Issuer |
 |---|---|
-| SecurityX · PenTest+ · CySA+ · Security+ · A+ | CompTIA |
+| SecurityX · PenTest+ · CySA+ ·SecAI+ · Security+ · A+ | CompTIA |
 | Splunk Core Certified Power User & Core Certified User | Splunk |
 | AWS Cloud Practitioner (CCP) | Amazon |
 | Azure Fundamentals (AZ-900) | Microsoft |
